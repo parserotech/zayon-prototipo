@@ -1066,6 +1066,7 @@ function overview() {
       })
       .join("") +
     "</div>" +
+    cfStrip() +
     '<div class="charts"><section class="box pad"><div class="flex"><h2>Fluxo de caixa</h2>' +
     btn("Detalhes " + icon("arrow-up-right"), "cashDetail()", "link push") +
     '</div><div class="legend flex">' +
